@@ -1,6 +1,19 @@
 #EXTM3U
 
 
+#EXTINF:-1 tvg-id="Canal10.cr@SD",Canal 10 (720p) [Not 24/7]
+https://acceso.mediosdecostarica.com:3606/hybrid/play.m3u8
+
+
+#EXTINF:-1 tvg-id="OPA.cr@SD",¡OPA! (1080i) [Geo-blocked]
+https://5fc584f3f19c9.streamlock.net/genteopa/videogenteopa/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ImpactChannel.cr@SD",Impact Channel
+https://5fe2654d6127d.streamlock.net/impactchannel/videoimpactchannel/playlist.m3u8
+
+#EXTINF:-1 tvg-id="LuzNacienteTV.cr@SD",Luz Naciente TV
+https://streeming.protoscr.com:3858/live/streeminglive.m3u8
+
 #EXTINF:-1, Canal 1 | CR
 https://59ef525c24caa.streamlock.net/canal1cr/canal1cr/playlist.m3u8?PlaylistM3UCL
 
@@ -9,7 +22,6 @@ https://alba-cr-repretel-c2.stream.mediatiquestream.com/index.m3u8
 
 #EXTINF:-1 ,Enlace
 https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
-
 
 
 #EXTINF:-1, Repretel Canal 4 | CR
